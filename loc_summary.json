@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-15 06:26 UTC",
+  "generated_utc": "2026-12-21 18:48 UTC",
   "languages": {
     "C": {
-      "code": 70559,
-      "comments": 17497,
-      "blanks": 12704
+      "code": 116234,
+      "comments": 27669,
+      "blanks": 20126
     },
     "C++": {
-      "code": 219835,
-      "comments": 61098,
-      "blanks": 30320
+      "code": 331488,
+      "comments": 83576,
+      "blanks": 47197
     },
     "Java": {
       "code": 33936,
@@ -28,9 +28,9 @@
     }
   },
   "grand": {
-    "code": 412150,
-    "comments": 112349,
-    "blanks": 61634,
-    "lines": 586133
+    "code": 569478,
+    "comments": 144999,
+    "blanks": 85933,
+    "lines": 800410
   }
 }
